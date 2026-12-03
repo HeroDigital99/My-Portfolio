@@ -1,9 +1,0 @@
-{
-  "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "hussein-seliman-portfolio",
-  "compatibility_date": "2026-11-22",
-  "assets": {
-    "directory": "./",
-    "binding": "ASSETS"
-  }
-}
